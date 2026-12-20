@@ -1,13 +1,15 @@
 # Análise de Tendências a Cancelamento de Cartão de Crédito
 
 Projeto de Análise Exploratória de Dados (EDA) desenvolvido com Python e Pandas para investigar o comportamento de clientes de cartão de crédito e identificar os principais fatores associados ao *churn* (cancelamento).
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1bXUWEIIlNTQv6BKwjt_0XnjYnt0XfQS3?usp=sharing)
 
 ## Contexto e Problema de Negócio
+
 Uma operadora de cartão de crédito registrou um aumento expressivo na taxa de cancelamento de cartões, impactando diretamente a receita e os custos de aquisição. O objetivo desta análise é diagnosticar o perfil dos clientes propensos ao *churn* e extrair *insights* que apoiem estratégias de retenção.
 
 ## Fonte de Dados
 * **Dataset:** [Credit Card Customers (Kaggle)](https://www.kaggle.com/sakshigoyal7/credit-card-customers)
-* **Escopo:** Registros históricos contendo informações demográficas, limites, histórico de transações e status do cliente (ativo vs. cancelado).
+* **Escopo:** Registros contendo informações dos clientes, limites, histórico de transações e status do cliente (ativo vs. cancelado).
 
 ## Metodologia e Etapas
 1. **Ingestão e Inspeção Inicial:** Carregamento dos dados, verificação de dimensionalidade, tipos de dados (`dtypes`) e consistência geral.
@@ -16,8 +18,8 @@ Uma operadora de cartão de crédito registrou um aumento expressivo na taxa de 
 4. **Visualização de Dados:** Construção de gráficos para evidenciar distribuições e correlações relevantes para o negócio.
 
 ## Principais Insights
-> *Substitua os tópicos abaixo pelos achados reais do seu notebook após concluir a revisão:*
-* **[Insight 1]:** *(Ex.: Clientes com menor volume e quantidade de transações nos últimos 12 meses apresentam maior concentração de churn.)*
+
+* **[Insight 1]:** (Clientes com menor volume e quantidade de transações nos últimos 12 meses apresentam maior concentração de churn)
 * **[Insight 2]:** *(Ex.: A queda no uso do limite de crédito e maior número de contatos com o suporte sinalizam risco de cancelamento.)*
 * **[Insight 3]:** *(Ex.: Recomenda-se direcionar campanhas de retenção preventiva para clientes que atingirem esses gatilhos comportamentais.)*
 
