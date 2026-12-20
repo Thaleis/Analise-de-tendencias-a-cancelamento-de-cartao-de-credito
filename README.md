@@ -1,0 +1,1 @@
+# An-lise-de-Tend-ncias-a-Cancelamento-de-Cart-o-de-Cr-dito
